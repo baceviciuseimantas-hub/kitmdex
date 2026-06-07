@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="lt">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KitmDex</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-mark">
+                <img src="images/kitm.jpg" alt="kitm lg" />
+            </div>
+            <div class="logo-text">
+                <span class="logo-title">KitmDex</span>
+                <span class="logo-subtitle">Eimanto Baceviciaus</span>
+            </div>
+        </div>
+
+        <div class="search-wrap">
+            <input id="searchInput" type="search" placeholder="Ieškoti pagal vardą" aria-label="Ieškoti pagal vardą" />
+            <select id="typeFilter" aria-label="Filtruoti pagal tipą">
+                <option value="">Visi tipai</option>
+            </select>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="status" class="status">Kraunami pokemonai...</section>
+        <section id="grid" class="grid"></section>
+        <div id="pagination" class="pagination"></div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <p class="footer-title">Eimanto Baceviciaus GJSM23/1</p>
+                <p class="footer-copy">Sukurta su PokeAPI.</p>
+            </div>
+            <div class="footer-links">
+                <a href="https://pokeapi.co/" target="_blank" rel="noreferrer">PokeAPI</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-backdrop" data-close="true"></div>
+        <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" aria-label="Uždaryti" data-close="true">x</button>
+            <div id="modalBody" class="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
